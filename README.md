@@ -2,7 +2,7 @@
 
 The website for the Portcullis Collective: people who start things round Portchester, Fareham, Portsmouth, Gosport and Havant, working out together how to keep them going.
 
-Live at **collective.wundr.space**.
+Live at **collective.wundr.dev**.
 
 ## What's here
 
