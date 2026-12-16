@@ -8,63 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#F0ECE2;color:#0E0E0C;font-family:'Space Mono',monospace;font-size:16px;line-height:1.55}
-a{color:#0E0E0C}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-.display{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase}
-header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:20px;padding-bottom:20px;border-bottom:3px solid #0E0E0C}
-.logo{font-size:26px;letter-spacing:.02em}
-nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px;font-weight:700}
-nav a{padding:12px 0}
-nav a.cta{padding:12px 14px;background:#D6FF2E;text-decoration:none}
-.hero{padding:56px 24px 64px;display:flex;flex-direction:column;gap:28px}
-.kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-h1{margin:0;font-size:128px;line-height:1.1}
-.hl{display:inline-block;background:#D6FF2E;line-height:.92;padding:6px 14px 2px}
-.lead{margin:0;max-width:720px;font-size:20px;line-height:1.5}
-.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
-.btn{background:#0E0E0C;color:#F0ECE2;padding:16px 24px;font-weight:700;text-decoration:none}
-section.dark{background:#0E0E0C;color:#F0ECE2}
-section.acid{background:#D6FF2E}
-.sec{padding:64px 24px;display:flex;flex-direction:column;gap:32px}
-h2{margin:0;font-size:56px;line-height:1.05}
-h3{margin:0;font-size:17px}
-.cols{display:flex;flex-wrap:wrap;gap:24px}
-.cols>div{flex:1 1 220px;display:flex;flex-direction:column;gap:8px}
-.cols p{margin:0;font-size:14px}
-.rule>div{border-top:3px solid #D6FF2E;padding-top:14px}
-.num{font-size:44px;line-height:1}
-.meet{display:flex;flex-wrap:wrap;gap:40px}
-.meet>*{flex:1 1 380px;min-width:0}
-.facts{border-top:3px solid #0E0E0C;margin:0;padding:0;list-style:none}
-.facts li{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid #0E0E0C}
-.facts b{width:76px;flex:none;font-size:13px;letter-spacing:.08em}
-form{background:#F0ECE2;padding:28px;display:flex;flex-direction:column;gap:16px}
-label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
-input,textarea{min-height:46px;padding:10px 12px;border:2px solid #0E0E0C;background:#fff;font:inherit;font-weight:400}
-button{min-height:52px;background:#0E0E0C;color:#F0ECE2;border:0;font:inherit;font-weight:700;cursor:pointer}
-.hidden{position:absolute;left:-9999px}
-.cards{display:flex;flex-wrap:wrap;gap:20px}
-.cards>div{flex:1 1 440px;border:2px solid #0E0E0C;padding:20px;display:flex;flex-direction:column;gap:8px}
-.cards p{margin:0;font-size:14px}
-.band{border-top:3px solid #0E0E0C;border-bottom:3px solid #0E0E0C}
-.band .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:26px;line-height:1.1}
-footer .wrap{padding-top:40px;padding-bottom:56px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;font-size:14px}
-footer div{display:flex;flex-direction:column;gap:4px}
-@media (max-width:720px){h1{font-size:60px}h2{font-size:38px}.band .wrap{font-size:22px}}
-</style>
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 
 <header><div class="wrap">
-<span class="display logo">Portcullis Collective</span>
+<a href="/" class="display logo" style="text-decoration:none">Portcullis Collective</a>
 <nav>
-<a href="#why">Why</a>
-<a href="#how">How</a>
-<a href="#meet">Meet</a>
-<a class="cta" href="#join">Put your name down</a>
+<a href="/#why">Why</a>
+<a href="/#how">How</a>
+<a href="/#meet">Meet</a>
+<a href="/vision.html">Vision</a>
+<a href="/#spread">Spread the word</a>
+<a class="cta" href="/#join">Put your name down</a>
 </nav>
 </div></header>
 
@@ -134,6 +90,18 @@ footer div{display:flex;flex-direction:column;gap:4px}
 <div><h3>Tools we own</h3><p>Open-source software for events and sign-ups, run by us, so our community's data stays ours.</p></div>
 </div>
 </section>
+
+<section id="spread" class="dark"><div class="wrap sec meet">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<h2 class="display">Spread the word</h2>
+<p style="margin:0;max-width:560px">Know someone who started something round here? Print the poster for your window, pin it on a noticeboard, or send it on. The QR code brings people straight to this page.</p>
+<div class="row">
+<a class="btn" style="background:#D6FF2E;color:#0E0E0C" href="/portcullis-collective-poster.pdf" download>Download the poster (PDF, A4)</a>
+<a href="/portcullis-collective-poster.png" download style="color:#F0ECE2;font-weight:700;padding:12px 0">or as an image for sharing</a>
+</div>
+</div>
+<a class="poster-thumb" href="/portcullis-collective-poster.pdf" style="display:block"><img src="/poster-thumb.png" alt="The Portcullis Collective poster: What would make it last? First gathering at Portcullis Taphouse, 4th Monday of the month at 10:00." width="397" height="562" style="width:100%;height:auto;display:block;border:3px solid #F0ECE2"></a>
+</div></section>
 
 <section class="band"><div class="wrap display">
 <span>Owned by the people who use it</span>

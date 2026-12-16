@@ -8,6 +8,9 @@ Live at **collective.wundr.dev**.
 
 - `site/index.html`: the landing page, with the sign-up form
 - `site/thanks.html`: the page people see after signing up
+- `site/vision.html`: the draft vision, for the first meeting to shape
+- `site/styles.css`: shared styles
+- `site/portcullis-collective-poster.pdf` and `.png`: the poster, to download and share
 - `.github/workflows/deploy.yml`: deploys `site/` to Netlify on every push to `main`
 
 The site is plain HTML and CSS, with no build step. Edit a file, push to `main`, and it goes live.
