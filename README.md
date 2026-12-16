@@ -23,6 +23,17 @@ A GitHub Action runs the Netlify CLI and publishes the `site` folder. It needs t
 
 The sign-up form is handled by Netlify Forms. Submissions appear in the Netlify dashboard under Forms. Form detection must be switched on for the site.
 
+## Licence
+
+This project is shared openly so others can build on it.
+
+- **Code** (HTML, CSS, workflow): [MIT](LICENSE)
+- **Written content and design**: [CC BY 4.0](LICENSE-CONTENT.md). Reuse it freely, with credit.
+
+### Starting your own collective?
+
+Fork away, and please do. The licences cover the code and the words, not the name: "Portcullis Collective" and "Portcullis" belong to their owners. Give your version a name of its own, and remove our names, contact details and meeting details before you publish it.
+
 ## Contributing
 
 This is a community project, built in the open. Suggestions and pull requests are welcome.
