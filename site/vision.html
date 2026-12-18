@@ -8,13 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="/styles.css">
+<script src="/menu.js" defer></script>
 </head>
 <body>
 
 <header><div class="wrap">
 <a href="/" class="display logo" style="text-decoration:none">Portcullis Collective</a>
-<nav>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+<svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+<svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+</button>
+<nav id="site-nav" aria-label="Main">
 <a href="/#why">Why</a>
 <a href="/#how">How</a>
 <a href="/#meet">Meet</a>
