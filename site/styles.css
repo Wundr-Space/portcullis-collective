@@ -33,6 +33,11 @@ h3{margin:0;font-size:17px}
 form{background:#F0ECE2;padding:28px;display:flex;flex-direction:column;gap:16px}
 label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
 input,textarea{min-height:46px;padding:10px 12px;border:2px solid #0E0E0C;background:#fff;font:inherit;font-weight:400}
+input,textarea{font-size:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+textarea{display:block;width:100%;min-height:144px;line-height:1.5;resize:vertical;field-sizing:content}
+.count{font-size:13px}
+.count.full{font-weight:700}
 button{min-height:52px;background:#0E0E0C;color:#F0ECE2;border:0;font:inherit;font-weight:700;cursor:pointer}
 .hidden{position:absolute;left:-9999px}
 .cards{display:flex;flex-wrap:wrap;gap:20px}

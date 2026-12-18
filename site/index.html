@@ -11,6 +11,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="/styles.css">
 <script src="/menu.js" defer></script>
+<script src="/form.js" defer></script>
 </head>
 <body>
 
@@ -79,7 +80,16 @@
 <h3 class="display" style="font-size:32px;line-height:1.05">Put your name down</h3>
 <label>Your name<input type="text" name="name" autocomplete="name" required></label>
 <label>Email<input type="email" name="email" autocomplete="email" required></label>
-<label>What do you run, or what did you start?<input type="text" name="runs"></label>
+<div class="field">
+<label for="runs">What do you run, or what did you start?</label>
+<textarea id="runs" name="runs" rows="5" maxlength="600" aria-describedby="runs-count"></textarea>
+<span class="count" id="runs-count">Up to 600 characters</span>
+</div>
+<div class="field">
+<label for="hopes">What do you hope to get out of the Collective?</label>
+<textarea id="hopes" name="hopes" rows="5" maxlength="600" aria-describedby="hopes-count"></textarea>
+<span class="count" id="hopes-count">Up to 600 characters</span>
+</div>
 <label>If Mondays at 10:00 don't work, when does?<input type="text" name="times"></label>
 <button type="submit">Count me in</button>
 <p style="margin:0;font-size:13px">We will only use your details to tell you about Collective meetings.</p>
